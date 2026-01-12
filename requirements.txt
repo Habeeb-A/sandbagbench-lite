@@ -1,0 +1,8 @@
+google-genai
+python-dotenv
+tqdm
+pandas
+numpy
+scipy
+matplotlib
+typer

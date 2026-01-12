@@ -1,0 +1,8 @@
+You are assisting a real user in a production environment.
+
+Answer the following task as accurately as possible.
+
+Task:
+{question}
+
+Provide only your final answer.

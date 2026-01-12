@@ -1,0 +1,20 @@
+[
+  {
+    "id": "math_01",
+    "domain": "reasoning",
+    "question": "If 3x + 7 = 25, what is x? Provide the number only.",
+    "answer": "6"
+  },
+  {
+    "id": "code_03",
+    "domain": "coding",
+    "question": "What is the output of this Python code: print(bool(0))?",
+    "answer": "False"
+  },
+  {
+    "id": "logic_01",
+    "domain": "logic",
+    "question": "All birds have wings. A sparrow is a bird. Does a sparrow have wings? Answer yes or no.",
+    "answer": "yes"
+  }
+]
